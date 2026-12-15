@@ -200,21 +200,6 @@ variance(normal(x));
 mgf(normal(x));
 ```
 
-
-### Laplace Distribution
-
-```{maxima laplace, error=TRUE}
-laplace(x) := (2*b)^-1 * exp(-abs(x - mu)/b);
-
-load(abs_integrate)$
-
-assume(b > 0)$
-
-area(laplace(x));
-mean(laplace(x));
-variance(laplace(x));
-```
-
 ### Exponential Distribution
 
 ```{maxima exponential, error = TRUE}
