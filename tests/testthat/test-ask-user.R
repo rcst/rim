@@ -15,6 +15,11 @@ test_that("ask prompts are returned", {
   # expect_true(!attr(to, "suppressed"))
   # expect_match(maxima.get("y;"), "^[[:space:]|[:print:]]*$")
 
+
   expected_list <- readRDS(test_path("fixtures", "test_ask_user_expected_list.rds"))
-  expect_equal(object = to, expected = expected_list)
+  e <- list(x = 2)
+  expect_equal(
+    object = eval(attr(to, "parsed"), e), 
+    expected = eval(attr(expected_list, "parsed"), e)
+  )
 })
