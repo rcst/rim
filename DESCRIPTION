@@ -1,8 +1,8 @@
 Package: rim
 Type: Package
 Title: Interface to 'Maxima', Enabling Symbolic Computation
-Version: 0.9.0
-Date: 2026-10-28
+Version: 0.9.1
+Date: 2026-12-15
 Authors@R: c(
     person("Eric", "Stemmler", email = "stemmler.eric@gmail.com", role = c("aut", "cre")),
     person("Kseniia", "Shumelchyk", email = "shumelchyk@gmail.com", role = c("aut")),
