@@ -200,18 +200,6 @@ variance(normal(x));
 mgf(normal(x));
 ```
 
-### Exponential Distribution
-
-```{maxima exponential, error = TRUE}
-expo(x) := unit_step(x) * lambda * exp(-lambda * x);
-
-assume(lambda > 0)$
-
-area(expo(x));
-mean(expo(x));
-variance(expo(x));
-```
-
 # Matrices
 
 ```{maxima matrices}
