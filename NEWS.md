@@ -1,3 +1,11 @@
+# rim 0.9.2
+## Minor
+- fixed various test failures for CRAN machine on Fedora 44
+
+# rim 0.9.1
+## Minor
+- fixed various test failures for CRAN machine on Fedora 44
+
 # rim 0.9.0
 ## Modifications
 - removed political banner from in startup message
